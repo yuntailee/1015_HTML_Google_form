@@ -1,0 +1,189 @@
+html,
+body {
+  background-color: rgb(240, 235, 248);
+}
+header,
+body,
+main,
+footer {
+  width: 65%;
+  margin: 0 auto;
+  border-radius: 8px;
+  font-family: "Google Sans", "Roboto", arial, sans-serif;
+}
+
+header,
+main,
+footer {
+  font-family: "Roboto", sans-serif;
+  border-radius: 8px;
+}
+
+.header_color {
+  background-color: rgb(103, 58, 183);
+  height: 15px;
+  width: 100%;
+  position: absolute;
+  top: 0;
+  left: 0;
+  border-radius: 8px 8px 0 0;
+}
+
+.header_content {
+  display: block;
+  margin: 12px auto;
+  background-color: #ffffff;
+  border: 1px solid rgb(218, 220, 224);
+  border-radius: 8px;
+  padding: 22px 24px 0px;
+  position: relative;
+  height: 100%;
+}
+
+.header_content_title {
+  font-size: 24px;
+  display: flex;
+  flex-direction: column;
+  font-weight: 400;
+  margin-bottom: 0%;
+}
+
+.container {
+  display: block;
+  background-color: #ffffff;
+  padding: 20px;
+  height: auto;
+  border-radius: 8px;
+}
+.form_label {
+  display: block;
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+
+input {
+  border-top: 0px;
+  border-left: 0px;
+  border-right: 0px;
+  border-bottom: 0.5px solid #b6b4b4;
+  outline: none;
+  width: 50%;
+}
+
+.form_content {
+  border-top: 0px;
+  border-left: 0px;
+  border-right: 0px;
+  border-bottom: 0.5px solid #b6b4b4;
+  outline: none;
+  width: 50%;
+}
+
+.button {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 20px;
+}
+
+.button button[type="submit"] {
+  background-color: #673ab7;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.button button[type="submit"]:hover {
+  background-color: #5e35b1;
+}
+
+.button button[type="reset"] {
+  background: none;
+  border: none;
+  color: #673ab7;
+  cursor: pointer;
+  font-size: 14px;
+  text-decoration: underline;
+}
+
+.button button[type="reset"]:hover {
+  color: #5e35b1;
+}
+
+.footer-content {
+  padding: 20px;
+  margin-top: 20px;
+  font-size: 14px;
+  color: #5f6368;
+}
+
+.footer-content p {
+  margin: 8px 0;
+  line-height: 1.4;
+}
+
+.footer-content p:first-child {
+  text-align: left;
+}
+
+.footer-content p:not(:first-child) {
+  text-align: center;
+}
+
+.footer-content a {
+  color: #1a73e8;
+  text-decoration: none;
+}
+
+.footer-content a:hover {
+  text-decoration: underline;
+}
+
+.google-brand {
+  text-align: center;
+  margin-top: 20px;
+  padding-top: 20px;
+  border-top: 1px solid #dadce0;
+}
+
+.google-brand a {
+  font-size: 18px;
+  font-weight: 500;
+  color: #1a73e8;
+  text-decoration: none;
+  font-family: "Google Sans", "Roboto", arial, sans-serif;
+}
+
+.google-brand a:hover {
+  text-decoration: underline;
+}
+
+/* 修正選項對齊問題 */
+.container {
+  text-align: left;
+}
+
+/* Radio 和 Checkbox 樣式 */
+input[type="radio"],
+input[type="checkbox"] {
+  width: auto;
+  margin-right: 8px;
+  border: none;
+  border-bottom: none;
+}
+
+/* Radio 和 Checkbox 的 label 樣式 */
+label {
+  display: block;
+  margin-bottom: 8px;
+  cursor: pointer;
+}
+
+/* 確保選項左對齊 */
+.container label {
+  text-align: left;
+}

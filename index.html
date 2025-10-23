@@ -1,0 +1,315 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="stylee.css" />
+    <title>F2E02 表單練習</title>
+  </head>
+  <body>
+    <header>
+      <div class="header_content">
+        <div class="header_color"></div>
+        <div class="header_content_title">
+          <h1>F2E02 表單練習</h1>
+          <h3>僅供新尖兵 F2E02 表單切版練習作業</h3>
+        </div>
+        <br />
+        <div>
+          <h3>
+            <a href="https://www.google.com">登入Google</a>即可儲存進度。<a
+              href="https://www.google.com"
+              >瞭解詳情</a
+            >
+          </h3>
+        </div>
+        <div>
+          <h3>*表示必填問題</h3>
+        </div>
+      </div>
+      <nav>
+        <!-- 待保留，暫時還沒做，有點複雜，三個選項有些是跳新分頁，有些是彈窗 
+        <button>
+          <a href="https://www.google.com" target="_blank">
+            <img
+              src="https://www.gstatic.com/images/branding/googlelogo/svg/googlelogo_dark_clr_74x24px.svg"
+              alt="Google表單"
+            />
+          </a>
+        </button>
+        -->
+      </nav>
+    </header>
+
+    <main>
+      <form action="https://www.google.com" method="post">
+        <div class="container">
+          <label for="name" class="form_label">姓名</label> <span></span>
+          <br />
+          <input
+            type="text"
+            id="name"
+            name="name"
+            class="form_content"
+            required
+          />
+        </div>
+        <br />
+
+        <div class="container">
+          <label for="email" class="form_label">信箱</label>
+          <span></span>
+          <br />
+          <input
+            type="email"
+            id="email"
+            name="email"
+            class="form_content"
+            required
+          />
+        </div>
+        <br />
+
+        <div class="container">
+          <label for="birthday" class="form_label">生日</label>
+          <br />
+          <span>日期</span>
+          <br />
+          <div class="form_content">
+            <input
+              type="date"
+              min="1900-01-01"
+              max="2025-12-31"
+              id="birthday"
+              name="birthday"
+            />
+          </div>
+        </div>
+        <br />
+
+        <div class="container">
+          <label for="message" class="form_label">想跟老師說悄悄話</label>
+          <br />
+          <input type="text" name="message" id="message" class="form_content" />
+        </div>
+        <br />
+
+        <div class="container">
+          <label for="color" class="form_label">喜歡的顏色</label>
+          <br />
+          <label><input type="radio" name="color" value="yellow" />黃色</label>
+
+          <label><input type="radio" name="color" value="green" />綠色</label>
+
+          <label><input type="radio" name="color" value="red" />紅色</label>
+        </div>
+
+        <br />
+        <div class="container">
+          <label for="foodtype" class="form_label">喜歡吃的飲食類型</label>
+          <br />
+          <label
+            ><input
+              type="checkbox"
+              name="foodtype"
+              id="chinese"
+              value="chinese"
+            />中式</label
+          >
+          <label
+            ><input
+              type="checkbox"
+              name="foodtype"
+              id="italian"
+              value="italian"
+            />義式</label
+          >
+          <label
+            ><input
+              type="checkbox"
+              name="foodtype"
+              id="japanese"
+              value="japanese"
+            />日式</label
+          >
+          <label
+            ><input
+              type="checkbox"
+              name="foodtype"
+              id="korean"
+              value="korean"
+            />韓式</label
+          >
+          <label
+            ><input
+              type="checkbox"
+              name="foodtype"
+              id="american"
+              value="american"
+            />美式</label
+          >
+          <label
+            ><input
+              type="checkbox"
+              name="foodtype"
+              id="thai"
+              value="thai"
+            />泰式</label
+          >
+        </div>
+        <br />
+        <div class="container">
+          <label for="country" class="form_label"
+            >最想去的國家(使用 optgroup 將選項分為不同洲)</label
+          >
+          <br />
+          <select name="country" id="country">
+            <option value="asia">選擇</option>
+            <optgroup label="亞洲">
+              <option value="japan">日本</option>
+              <option value="korea">韓國</option>
+              <option value="thailand">泰國</option>
+            </optgroup>
+            <optgroup label="歐洲">
+              <option value="france">法國</option>
+              <option value="germany">德國</option>
+            </optgroup>
+            <optgroup label="北美洲">
+              <option value="canada">加拿大</option>
+              <option value="usa">美國</option>
+            </optgroup>
+          </select>
+        </div>
+        <br />
+        <div class="button">
+          <div><button type="submit" id="submitBtn">送出</button></div>
+          <div><button type="button" id="clearBtn">清除表單</button></div>
+        </div>
+      </form>
+    </main>
+    <footer>
+      <div class="footer-content">
+        <p>請勿利用 Google 表單送出密碼。</p>
+        <p>
+          這份表單是在五倍紅寶石程式資訊教育股份有限公司中建立。-<a
+            href="https://www.google.com"
+            >聯絡表單擁有者</a
+          >
+        </p>
+        <p>這份表單很可疑嗎? <a href="https://www.google.com">報告</a></p>
+        <div class="google-brand">
+          <a
+            href="https://www.google.com"
+            target="_blank"
+            rel="noopener noreferrer"
+            >Google 表單</a
+          >
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      // 等待頁面載入完成後執行
+      document.addEventListener("DOMContentLoaded", function () {
+        // 清除表單功能
+        const clearBtn = document.getElementById("clearBtn");
+        if (clearBtn) {
+          clearBtn.addEventListener("click", function () {
+            if (confirm("確定要清除所有表單內容嗎？")) {
+              document.querySelector("form").reset();
+              // 清除所有輸入框的值
+              const inputs = document.querySelectorAll("input, select");
+              inputs.forEach((input) => {
+                if (input.type === "radio" || input.type === "checkbox") {
+                  input.checked = false;
+                } else {
+                  input.value = "";
+                }
+              });
+              alert("表單已清除！");
+            }
+          });
+        } else {
+          console.error("找不到 clearBtn 元素");
+        }
+
+        // 表單提交功能
+        const submitBtn = document.getElementById("submitBtn");
+        if (submitBtn) {
+          submitBtn.addEventListener("click", function (e) {
+            e.preventDefault(); // 防止表單實際提交
+
+            // 檢查必填欄位
+            const name = document.getElementById("name").value.trim();
+            const email = document.getElementById("email").value.trim();
+
+            if (!name) {
+              alert("請填寫姓名！");
+              document.getElementById("name").focus();
+              return;
+            }
+
+            if (!email) {
+              alert("請填寫信箱！");
+              document.getElementById("email").focus();
+              return;
+            }
+
+            // 驗證信箱格式
+            const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+            if (!emailRegex.test(email)) {
+              alert("請輸入有效的信箱格式！");
+              document.getElementById("email").focus();
+              return;
+            }
+
+            // 收集表單資料
+            const formData = {
+              name: name,
+              email: email,
+              birthday: document.getElementById("birthday").value,
+              message: document.getElementById("message").value,
+              color:
+                document.querySelector('input[name="color"]:checked')?.value ||
+                "未選擇",
+              foodtype: Array.from(
+                document.querySelectorAll('input[name="foodtype"]:checked')
+              ).map((cb) => cb.value),
+              country: document.getElementById("country").value,
+            };
+
+            // 顯示提交結果
+            console.log("表單資料：", formData);
+            alert(
+              "表單提交成功！\n\n提交的資料：\n" +
+                "姓名：" +
+                formData.name +
+                "\n" +
+                "信箱：" +
+                formData.email +
+                "\n" +
+                "生日：" +
+                (formData.birthday || "未填寫") +
+                "\n" +
+                "悄悄話：" +
+                (formData.message || "未填寫") +
+                "\n" +
+                "喜歡的顏色：" +
+                formData.color +
+                "\n" +
+                "飲食類型：" +
+                (formData.foodtype.length > 0
+                  ? formData.foodtype.join(", ")
+                  : "未選擇") +
+                "\n" +
+                "想去的國家：" +
+                (formData.country === "asia" ? "未選擇" : formData.country)
+            );
+          });
+        } else {
+          console.error("找不到 submitBtn 元素");
+        }
+      });
+    </script>
+  </body>
+</html>
